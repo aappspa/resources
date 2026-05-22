@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AAPPSPA InterAct — Community Guidelines & FAQs</title>
+
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --ink:        #1c1c24;
+    --paper:      #f4f1ec;
+    --cream:      #e8e3d8;
+    --accent:     #9b7d5a;
+    --blue-light: #b8cdd8;
+    --blue-mid:   #6a8fa5;
+    --blue-dark:  #4e6472;
+    --header-bg:  #1c2230;
+    --mid:        #4a5260;
+    --rule:       #1c2230;
+    --light-rule: #b8c4ca;
+  }
+
+  body {
+    background: #8a9aa8;
+    font-family: 'Lora', 'TeX Gyre Pagella', Georgia, serif;
+    color: var(--ink);
+    padding: 24px;
+  }
+
+  .document {
+    max-width: 860px;
+    margin: 0 auto;
+    background: var(--paper);
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='300' height='300'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='300' height='300' filter='url(%23n)' opacity='0.04'/%3E%3C/svg%3E");
+    box-shadow: 0 4px 40px rgba(0,0,0,0.4);
+  }
+
+  /* ── HEADER ── */
+  .doc-header {
+    background: var(--header-bg);
+    padding: 28px 44px 22px;
+    text-align: center;
+  }
+  .doc-header-meta {
+    font-family: 'Poppins', 'TeX Gyre Adventor', Arial, sans-serif;
+    font-size: 10px;
+    letter-spacing: 0.22em;
+    text-transform: uppercase;
+    color: #7a94a8;
+    margin-bottom: 12px;
+  }
+  .doc-header-title {
+    font-family: 'TeX Gyre Pagella', 'Lora', Georgia, serif;
+    font-size: 68px;
+    line-height: 1;
+    color: #f4f1ec;
+    letter-spacing: 0.03em;
+  }
+  .doc-header-title span {
+    color: var(--accent);
+  }
+  .doc-header-sub {
+    font-family: 'TeX Gyre Pagella', 'Lora', Georgia, serif;
+    font-style: italic;
+    font-size: 20px;
+    color: #a8bfcc;
+    margin-top: 8px;
+  }
+  .doc-header-rule {
+    height: 3px;
+    background: linear-gradient(to right, #2e3d4e 25%, var(--accent) 25% 75%, #2e3d4e 75%);
+    margin-top: 18px;
+  }
+
+  .kicker-bar {
+    background: var(--rule);
+    color: var(--paper);
+    text-align: center;
+    font-family: 'Poppins', 'TeX Gyre Adventor', Arial, sans-serif;
+    font-size: 11px;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    padding: 6px 0;
+  }
+
+  /* ── BODY ── */
+  .doc-body {
+    padding: 8px 20px 44px;
+  }
+
+  /* INTRO */
+  .intro {
+    border-bottom: 2px solid var(--rule);
+    padding-bottom: 12px;
+    margin-bottom: 16px;
+  }
+  .intro p {
+    font-size: 14.5px;
+    line-height: 1.68;
+    text-align: justify;
+    hyphens: auto;
+    margin-bottom: 8px;
+  }
+  .intro p:last-child { margin-bottom: 0; }
+  .intro p.lead {
+    font-family: 'TeX Gyre Pagella', 'Lora', Georgia, serif;
+    font-size: 15px;
+    font-style: italic;
+    color: var(--mid);
+  }
+
+  /* SECTION STRUCTURE */
+  .section {
+    margin-bottom: 22px;
+  }
+  .section-header {
+    display: flex;
+    align-items: baseline;
+    gap: 14px;
+    margin-bottom: 14px;
+    border-bottom: 2px solid var(--rule);
+    padding-bottom: 8px;
+    break-after: avoid;
+    page-break-after: avoid;
+  }
+  .section-number {
+    font-family: 'TeX Gyre Pagella', 'Lora', Georgia, serif;
+    font-size: 36px;
+    line-height: 1;
+    color: var(--blue-dark);
+    flex-shrink: 0;
+  }
+  .section-title {
+    font-family: 'TeX Gyre Pagella', 'Lora', Georgia, serif;
+    font-weight: 900;
+    font-size: 20px;
+    line-height: 1.1;
+    color: var(--ink);
+  }
+
+  /* SUBSECTION */
+  .subsection {
+    padding-top: 10px;
+    margin-bottom: 18px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .subsection-title {
+    font-family: 'Poppins', 'TeX Gyre Adventor', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.18em;
+    text-transform: uppercase;
+    color: var(--paper);
+    background: var(--blue-dark);
+    display: inline-block;
+    padding: 3px 10px;
+    margin-bottom: 8px;
+  }
+  .subsection-title.accent { background: var(--accent); }
+
+  p {
+    font-size: 13.5px;
+    line-height: 1.78;
+    margin-bottom: 10px;
+    text-align: justify;
+    hyphens: auto;
+    orphans: 3;
+    widows: 3;
+  }
+  p.note {
+    font-size: 12.5px;
+    font-style: italic;
+    color: var(--mid);
+  }
+
+  /* LISTS */
+  ul, ol {
+    padding-left: 0;
+    list-style: none;
+    margin-bottom: 10px;
+  }
+  ul li, ol li {
+    font-size: 13.5px;
+    line-height: 1.72;
+    padding: 4px 0 4px 20px;
+    position: relative;
+    color: var(--ink);
+  }
+  ul li::before {
+    content: '◆';
+    font-size: 7px;
+    position: absolute;
+    left: 0;
+    top: 8px;
+    color: var(--blue-dark);
+  }
+  ol { counter-reset: list; }
+  ol li { counter-increment: list; }
+  ol li::before {
+    content: counter(list) ".";
+    font-family: 'Poppins', 'TeX Gyre Adventor', Arial, sans-serif;
+    font-size: 11px;
+    font-weight: 600;
+    position: absolute;
+    left: 0;
+    top: 5px;
+    color: var(--blue-dark);
+  }
+
+  /* BOXES */
+  .box {
+    background: var(--blue-light);
+    border-top: 3px solid var(--blue-dark);
+    padding: 16px 18px;
+    margin: 12px 0 16px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .box ul li::before { color: var(--blue-dark); }
+
+  .box-dark {
+    background: var(--blue-dark);
+    padding: 16px 18px;
+    margin: 12px 0 16px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .box-dark p, .box-dark li { color: #e8f0f4; }
+  .box-dark ul li::before { color: #a8c8d8; }
+
+  .box-accent {
+    background: var(--accent);
+    padding: 16px 18px;
+    margin: 12px 0 16px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+  .box-accent p, .box-accent li { color: #f5e8d8; }
+  .box-accent ul li::before { color: #f5e8d8; }
+
+  .box-cream {
+    background: var(--cream);
+    border-left: 4px solid var(--accent);
+    padding: 14px 18px;
+    margin: 12px 0 16px;
+    break-inside: avoid;
+    page-break-inside: avoid;
+  }
+
+  .box-title {
+    font-family: 'TeX Gyre Pagella', 'Lora', Georgia, serif;
+    font-weight: 700;
+    font-size: 13.5px;
+    text-transform: uppercase;
+    letter-spacing: 0.06em;
+    margin-bottom: 10px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid rgba(0,0,0,0.15);
+    color: var(--ink);
+  }
+  .box-dark .box-title  { color: #d8eaf4; border-bottom-color: rgba(255,255,255,0.2); }
+  .box-accent .box-title { color: #f5e8d8; border-bottom-color: rgba(255,255,255,0.25); }
+  .box-cream .box-title { color: var(--accent); border-bottom-color: rgba(155,125,90,0.25); }
+
+  /* TWO-COL BOX ROW */
+  .two-col {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 14px;
+    margin: 12px 0 16px;
+  }
+
+  /* FAQ */
+  .faq-item {
+    break-inside: avoid;
+    page-break-inside: avoid;
+    border-bottom: 1px solid var(--light-rule);
+    padding: 14px 0;
+  }
+  .faq-item:first-child { padding-top: 0; }
+  .faq-q {
+    font-family: 'TeX Gyre Pagella', 'Lora', Georgia, serif;
+    font-weight: 700;
+    font-size: 14px;
+    color: var(--blue-dark);
+    margin-bottom: 6px;
+  }
+  .faq-a { font-size: 13.5px; line-height: 1.76; }
+  .faq-a a { color: var(--blue-mid); text-decoration: none; border-bottom: 1px solid var(--blue-light); }
+  .faq-a ol { margin-top: 6px; }
+
+  /* STEPS */
+  .steps { margin: 8px 0; }
+  .steps li { font-size: 12.5px; padding-left: 22px; }
+
+  /* ACKNOWLEDGMENT */
+  .acknowledgment {
+    background: var(--header-bg);
+    padding: 24px 28px;
+    margin-top: 32px;
+    text-align: center;
+  }
+  .acknowledgment p {
+    color: #c8d8e4;
+    font-size: 12.5px;
+    line-height: 1.78;
+    text-align: center;
+    margin-bottom: 8px;
+  }
+  .acknowledgment p:last-child { margin-bottom: 0; }
+  .acknowledgment .ack-title {
+    font-family: 'TeX Gyre Pagella', 'Lora', Georgia, serif;
+    font-style: italic;
+    font-size: 18px;
+    color: var(--accent);
+    margin-bottom: 12px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #2e3d4e;
+  }
+
+  /* RULES */
+  hr { border: none; border-top: 1px solid var(--light-rule); margin: 20px 0; }
+
+  .ornament {
+    text-align: center;
+    color: var(--blue-mid);
+    font-size: 14px;
+    margin: 4px 0 8px;
+    letter-spacing: 8px;
+  }
+
+  /* FOOTER */
+  .doc-footer {
+    border-top: 3px double var(--rule);
+    margin-top: 28px;
+    padding-top: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  .doc-footer p { font-size: 10px; color: var(--mid); font-family: 'Poppins', 'TeX Gyre Adventor', Arial, sans-serif; letter-spacing: 0.1em; text-transform: uppercase; }
+
+  a { color: var(--blue-mid); }
+
+  @media print {
+    body {
+      background: none;
+      padding: 0;
+      margin: 0;
+    }
+    .document {
+      max-width: 100%;
+      box-shadow: none;
+      background-image: none;
+    }
+  }
+
+  @page {
+    margin: 0.7in 0.8in;
+    size: letter;
+  }
+</style>
+</head>
+<body>
+<div class="document">
+
+  <!-- HEADER -->
+  <header class="doc-header">
+    <div class="doc-header-meta">AAPPSPA &nbsp;·&nbsp; Members-Only Listserv</div>
+    <div class="doc-header-title">Inter<span>Act</span></div>
+    <div class="doc-header-sub">Community Guidelines &amp; FAQs</div>
+    <div class="doc-header-rule"></div>
+  </header>
+  <div class="kicker-bar">Professional &nbsp;·&nbsp; Confidential &nbsp;·&nbsp; Member-Supported</div>
+
+  <!-- BODY -->
+  <div class="doc-body">
+
+    <!-- INTRO -->
+    <div class="intro">
+      <p class="lead">InterAct is the AAPPSPA listserv where full members exchange clinical and business questions, share resources, and learn from one another.</p>
+      <p>It works because members trust it — trust that the room is professional, that confidences are kept, and that the conversation stays focused on helping each other practice better. These guidelines exist to protect that trust.</p>
+      <p>Please read them in full before posting and revisit them whenever you need a refresher. By participating in InterAct, you agree to follow them.</p>
+    </div>
+
+    <div class="ornament">❧ &nbsp; ✦ &nbsp; ❧</div>
+
+    <!-- SECTION 1: COMMUNITY STANDARDS -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">1</div>
+        <div class="section-title">Community Standards</div>
+      </div>
+      <p>InterAct is a professional space. Every member is expected to uphold the following standards in every post, reply, and interaction.</p>
+
+      <div class="subsection">
+        <div class="subsection-title">Be Professional &amp; Respectful</div>
+        <ul>
+          <li>Critique ideas, not people. Disagreement is welcome; personal attacks, name-calling, condescension, and hostile language are not.</li>
+          <li>Assume good faith. Members come from different practice settings, training backgrounds, and clinical philosophies.</li>
+          <li>If a discussion gets heated, take it offline. Direct message or email — do not air private conflicts on the listserv.</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <div class="subsection-title">Stay on Topic</div>
+        <ul>
+          <li>Posts should center on clinical practice, business operations, professional development, or AAPPSPA-relevant topics.</li>
+          <li>Political commentary, off-topic debate, and personal grievances do not belong on InterAct.</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <div class="subsection-title">Use Your Full Name</div>
+        <p>Anonymous and pseudonymous posting is not permitted. Edit your display name in your Google Groups settings to show your first and last name (see FAQ below).</p>
+      </div>
+
+      <div class="subsection">
+        <div class="subsection-title">Protect Patient Privacy</div>
+        <p>Never include identifying patient information — names, dates of birth, photos, locations, or any combination of details that could identify a client. HIPAA applies here just as it does in your clinic.</p>
+      </div>
+
+      <div class="subsection">
+        <div class="subsection-title">No Solicitation or Self-Promotion</div>
+        <ul>
+          <li>InterAct is not a marketplace. Do not post advertisements, sales pitches, affiliate links, or recruiting messages unless explicitly approved by the board.</li>
+          <li>Sharing a resource you created is fine when it directly answers another member's question — not as a standalone promotional post.</li>
+          <li>Opportunities exist for corporate membership. All outreach from corporate members must be coordinated through <a href="mailto:sponsors@aappspa.org">sponsors@aappspa.org</a> in conjunction with the corporate membership committee.</li>
+        </ul>
+      </div>
+
+      <div class="subsection">
+        <div class="subsection-title">Defamation &amp; Product Criticism</div>
+        <p>Honest professional opinions about products, courses, and approaches are welcome. Statements that cross into defamation — false claims of fact about a person, company, or product — are not. When in doubt, stick to your own experience and use measured language.</p>
+      </div>
+    </div>
+
+    <!-- SECTION 2: CONFIDENTIALITY -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">2</div>
+        <div class="section-title">Confidentiality: What's Shared on InterAct Stays on InterAct</div>
+      </div>
+
+      <div class="box-cream">
+        <div class="box-title">Why This Matters</div>
+        <p style="margin-bottom:0;">Members ask hard clinical questions, share business struggles, and admit what they don't know — all because they trust the room. InterAct is a private, members-only space. Breaching that trust harms every member, not just the one whose post was shared.</p>
+      </div>
+
+      <p>Posts, replies, names, and any content shared on the listserv may not be screenshotted, quoted, paraphrased, forwarded, or otherwise shared outside of InterAct. This is non-negotiable.</p>
+
+      <div class="two-col">
+        <div class="box-dark">
+          <div class="box-title">You May Not</div>
+          <ul>
+            <li>Post screenshots of InterAct threads anywhere outside the listserv — social media, blogs, podcasts, or otherwise.</li>
+            <li>Quote or paraphrase another member's post publicly, even without naming them.</li>
+            <li>Forward emails or thread links to non-members, including colleagues, employees, or students.</li>
+            <li>Use InterAct content in CEU courses, presentations, or written materials without explicit written permission from the original poster.</li>
+          </ul>
+        </div>
+        <div class="box-accent">
+          <div class="box-title">You May</div>
+          <ul>
+            <li>Apply what you learn here in your own practice — that's the entire point.</li>
+            <li>Reach out directly to a poster off-list to continue a conversation.</li>
+            <li>Reference your own posts however you like.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- SECTION 3: VIOLATIONS -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">3</div>
+        <div class="section-title">When Standards Are Violated</div>
+      </div>
+
+      <p>AAPPSPA reserves the right to moderate InterAct to keep it a productive, safe, and professional space. The board and designated moderators may, at their discretion:</p>
+
+      <div class="box">
+        <ul>
+          <li>Issue a private warning.</li>
+          <li>Remove or edit posts that violate these guidelines.</li>
+          <li>Suspend posting privileges temporarily.</li>
+          <li>Remove a member from InterAct and/or AAPPSPA for repeated or serious violations.</li>
+        </ul>
+      </div>
+
+      <p>Confidentiality breaches — sharing InterAct content on social media or with non-members — and personal attacks are treated as serious violations and may result in immediate removal without prior warning.</p>
+      <p class="note">If you believe a post violates these guidelines, please do not engage publicly on the thread. Email the moderator directly at <a href="mailto:office@aappspa.org">office@aappspa.org</a>.</p>
+    </div>
+
+    <hr>
+
+    <!-- SECTION 4: FAQ -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-number">4</div>
+        <div class="section-title">Frequently Asked Questions</div>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">What is InterAct?</div>
+        <p class="faq-a">InterAct is AAPPSPA's members-only listserv. It's where full members ask clinical and business questions and get fast, thoughtful responses from peers. If you need advice or want to share a resource with the membership, this is the place.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">I'm having trouble logging in. What do I do?</div>
+        <p class="faq-a">Your AAPPSPA membership includes access to the Google Group. There are two ways to access posts:</p>
+        <ul class="faq-a">
+          <li>If you use Gmail or Google Workspace, click the grid icon (nine small squares) in the upper-right corner of your browser, scroll through the apps, and select Groups.</li>
+          <li>Or go directly to <a href="https://groups.google.com/forum/#!forum/aappspa-interact">groups.google.com</a> and search for AAPPSPA InterAct.</li>
+        </ul>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How do I change my settings?</div>
+        <p class="faq-a">You can update your display name, email address, and delivery frequency at any time:</p>
+        <ol class="faq-a steps">
+          <li>Sign in to <a href="https://groups.google.com">Google Groups</a>.</li>
+          <li>Click <strong>My Groups</strong> and choose <strong>AAPPSPA InterAct</strong>.</li>
+          <li>In the top right, click the membership icon, then <strong>Membership and email settings</strong>.</li>
+          <li>Click <strong>Edit</strong> next to your display name and enter your first and last name (required).</li>
+          <li>Choose your email delivery preference: every message, daily digest, or no email.</li>
+          <li>Click <strong>Save</strong>.</li>
+        </ol>
+        <p class="faq-a note">You can also temporarily suspend posts during vacation or medical leave through the same menu.</p>
+      </div>
+
+      <div class="faq-item">
+        <div class="faq-q">How do I post a question?</div>
+        <p class="faq-a">Either log in to the Google Group and post directly, or send your message to <a href="mailto:aappspa-interact@aappspa.org">aappspa-interact@aappspa.org</a> from the email address associated with your account.</p>
+      </div>
+
+      <div class="faq-item" style="border-bottom:none;">
+        <div class="faq-q">Who do I contact with a question or concern?</div>
+        <p class="faq-a">For technical issues, membership questions, or to report a guidelines violation, email <a href="mailto:office@aappspa.org">office@aappspa.org</a>.</p>
+      </div>
+    </div>
+
+    <!-- ACKNOWLEDGMENT -->
+    <div class="acknowledgment">
+      <div class="ack-title">A Note of Thanks</div>
+      <p>By participating in InterAct, you confirm that you have read and agree to follow these Community Guidelines. New members will be asked to acknowledge receipt of this document upon joining; current members are reminded that continued participation indicates ongoing agreement.</p>
+      <p>Thank you for helping make InterAct what it is. This community is only as strong as the members who show up for it — and we're grateful you're one of them.</p>
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="doc-footer">
+      <p>AAPPSPA &nbsp;·&nbsp; InterAct Guidelines</p>
+      <p>office@aappspa.org</p>
+    </footer>
+
+  </div><!-- end doc-body -->
+</div>
+</body>
+</html>
